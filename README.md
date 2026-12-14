@@ -1,22 +1,20 @@
-# poonamkhushi
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:112240,100:0891B2&height=220&section=header&text=Poonam%20Baghel&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Senior%20Software%20Engineer%20%7C%20Java%20Backend%20Developer&descSize=16&descAlignY=60" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Senior+Software+Engineer;Java+Backend+Developer;Spring+Boot+%26+Microservices;Distributed+Systems;Generative+AI+%26+Agentic+AI;320%2B+DSA+Problems+Solved" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Senior+Software+Engineer;Java+Backend+Developer;Spring+Boot+%26+Microservices;Full+Stack+Developer;Distributed+Systems;Generative+AI+%26+Agentic+AI" />
 
 ### 🎓 NIT Bhopal Graduate | 4.8 Years of Experience
 
-**Java • Spring Boot • Microservices • REST APIs • React.js • Agentic AI**
+**Java • Spring Boot • Microservices • React.js • Agentic AI**
 
 ![Experience](https://img.shields.io/badge/Experience-4.8_Years-0891B2?style=for-the-badge)
 ![Education](https://img.shields.io/badge/Graduate-NIT_Bhopal-0D1117?style=for-the-badge)
 ![DSA](https://img.shields.io/badge/DSA-320%2B_Problems-0891B2?style=for-the-badge&logo=leetcode)
 
 [![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/poonamkhushi)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/poonam-baghel-nitb2023)
-[![LeetCode](https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode)](https://leetcode.com/poonambaghel/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/poonam-baghel-nitb2023)
+[![LeetCode](https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/poonambaghel/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:poonamkumaribaghel98@gmail.com)
 
 </div>
@@ -25,18 +23,23 @@
 
 ## 👩‍💻 About Me
 
-Hi! I'm **Poonam Baghel**, a **Senior Software Engineer** with 4.8 years of professional experience in Java Backend Development and Web Application Engineering.
+Hi! I'm **Poonam Baghel**, a Senior Software Engineer with
+4.8 years of professional experience in Java Backend Development
+and Web Application Engineering.
 
-I specialize in building secure, scalable and maintainable applications using Java, Spring Boot, Microservices, REST APIs and distributed system technologies.
+I specialize in building secure, scalable and maintainable
+applications using Java, Spring Boot, Microservices, REST APIs
+and distributed system technologies.
 
-- 🎓 B.Tech in Computer Science & Engineering from NIT Bhopal (MANIT).
+- 🎓 B.Tech in Computer Science & Engineering from NIT Bhopal.
 - 💼 Senior Software Engineer at Cognizant.
 - 💻 Previously worked at Infosys.
 - 🧠 Solved 320+ Data Structures & Algorithms problems.
-- 🌍 Experience collaborating with international teams.
+- 🌍 Experience collaborating with international engineering teams.
 - 🔐 Experienced in secure backend application development.
+- ⚙️ Experienced in Microservices and distributed transactions.
 - 🤖 Working knowledge of Generative AI and Agentic AI.
-- 🚀 Passionate about scalable software systems and backend engineering.
+- 🚀 Passionate about scalable software systems and product engineering.
 
 ---
 
@@ -61,9 +64,9 @@ I specialize in building secure, scalable and maintainable applications using Ja
 ![Cognizant](https://img.shields.io/badge/Cognizant-Senior_Software_Engineer-0891B2?style=for-the-badge)
 
 - Developed and optimized Spring Boot RESTful APIs.
-- Implemented Saga Pattern for reliable distributed transactions across microservices.
-- Enhanced application performance using Redis caching, reducing latency by **25%**.
-- Automated credential retrieval and password rotation, reducing manual credential handling by **40%**.
+- Implemented Saga Pattern for reliable distributed transactions.
+- Enhanced application performance using Redis caching, reducing latency by 25%.
+- Automated credential retrieval and password rotation, reducing manual credential handling by 40%.
 - Established centralized secrets management using CyberArk Password Vault and Azure Key Vault.
 - Collaborated with geographically distributed engineering teams.
 
@@ -80,10 +83,10 @@ I specialize in building secure, scalable and maintainable applications using Ja
 ![Infosys](https://img.shields.io/badge/Infosys-Senior_Software_Engineer-007CC3?style=for-the-badge)
 
 - Developed backend services using Java and Spring Boot.
-- Optimized order processing and product modules, increasing transaction processing efficiency by **20%**.
+- Improved transaction processing efficiency by 20%.
 - Designed and maintained microservices architecture.
 - Developed RESTful APIs for product, order and customer services.
-- Optimized database queries, reducing API response time by **15%**.
+- Optimized database queries, reducing API response time by 15%.
 
 **Technology Stack**
 
@@ -98,7 +101,7 @@ I specialize in building secure, scalable and maintainable applications using Ja
 - Developed web application modules using React.js.
 - Secured application access using OAuth 2.0, JWT and RBAC.
 - Resolved production issues across microservices.
-- Improved system availability by **20%**.
+- Improved system availability by 20%.
 
 **Technology Stack**
 
@@ -110,9 +113,10 @@ I specialize in building secure, scalable and maintainable applications using Ja
 
 ### 🤖 Banking Transaction Assistant
 
-![Agentic AI](https://img.shields.io/badge/Project-Agentic_AI-0D1117?style=for-the-badge&logoColor=00BFFF)
+![AI](https://img.shields.io/badge/Agentic_AI-LangGraph-0891B2?style=for-the-badge)
 
-An Agentic AI application designed to classify customer intent and route requests to SQL-backed banking tools using LangGraph.
+An Agentic AI application designed to classify customer intent
+and route requests to SQL-backed banking tools using LangGraph.
 
 **Technology Stack**
 
@@ -128,15 +132,16 @@ An Agentic AI application designed to classify customer intent and route request
 - Offline and LLM-based execution.
 - Automated testing using Pytest.
 
-[![Explore GitHub](https://img.shields.io/badge/Explore_GitHub_Projects-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/poonamkhushi?tab=repositories)
+[![GitHub](https://img.shields.io/badge/Explore_Repositories-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/poonamkhushi?tab=repositories)
 
 ---
 
 ### 🏦 Credit Score Analysis Tool
 
-![Banking](https://img.shields.io/badge/Project-Banking_Microservices-0D1117?style=for-the-badge)
+![Backend](https://img.shields.io/badge/Backend-Microservices-0D1117?style=for-the-badge&logo=springboot)
 
-A credit scoring platform designed for transaction processing and real-time credit risk evaluation.
+A credit scoring platform designed for transaction processing
+and real-time credit risk evaluation.
 
 **Technology Stack**
 
@@ -152,6 +157,83 @@ A credit scoring platform designed for transaction processing and real-time cred
 - Rule-based and predictive scoring models.
 - Asynchronous event processing using Apache Kafka.
 - Secure REST API architecture.
+
+[![Source Code](https://img.shields.io/badge/View_Source_Code-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/poonamkhushi/CreditScoreAnalysisTool-master)
+
+---
+
+### 👥 Hire Employee
+
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
+
+An end-to-end application focused on the employee hiring process
+and recruitment workflows.
+
+**Technology Stack**
+
+`TypeScript`
+
+[![Source Code](https://img.shields.io/badge/View_Source_Code-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/poonamkhushi/Hire-Employee)
+
+---
+
+### 💬 Chit Chat Social
+
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+
+A JavaScript-based social communication application focused
+on digital interaction and communication.
+
+**Technology Stack**
+
+`JavaScript`
+
+[![Source Code](https://img.shields.io/badge/View_Source_Code-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/poonamkhushi/CHIT-CHAT-SOCIAL)
+
+---
+
+### 🛒 Add to Cart Application
+
+![React](https://img.shields.io/badge/React.js-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+A React.js application focused on shopping cart functionality
+and frontend application development.
+
+**Technology Stack**
+
+`React.js` `JavaScript`
+
+[![Source Code](https://img.shields.io/badge/View_Source_Code-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/poonamkhushi/AddtoCard--ReactJS)
+
+---
+
+### 🍔 Fast Food Zone App
+
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+
+A JavaScript-based web application focused on the fast-food domain
+and frontend web development.
+
+**Technology Stack**
+
+`JavaScript`
+
+[![Source Code](https://img.shields.io/badge/View_Source_Code-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/poonamkhushi/Fast-food-zone-app)
+
+---
+
+### 🍕 Pizza Mania
+
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+
+A pizza-themed web application developed using JavaScript,
+focused on frontend application development.
+
+**Technology Stack**
+
+`JavaScript`
+
+[![Source Code](https://img.shields.io/badge/View_Source_Code-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/poonamkhushi/Pizza-Mania)
 
 ---
 
@@ -183,9 +265,9 @@ A credit scoring platform designed for transaction processing and real-time cred
 
 ### 🌐 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,js,react&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,js,ts,react&theme=dark" />
 
-**HTML5 • JavaScript • React.js**
+**HTML5 • JavaScript • React.js • TypeScript (Project Exposure)**
 
 ### ☁️ Cloud & DevOps
 
@@ -211,8 +293,8 @@ A credit scoring platform designed for transaction processing and real-time cred
 
 ## ☕ Core Java Concepts
 
+- Core Java and Advanced Java
 - Object-Oriented Programming (OOP)
-- Core Java & Advanced Java
 - Java 8 Features
 - Stream API
 - Multithreading
@@ -231,7 +313,8 @@ A credit scoring platform designed for transaction processing and real-time cred
 
 </div>
 
-Solved **320+ DSA problems** across LeetCode, HackerRank and GeeksforGeeks.
+Solved **320+ DSA problems** across LeetCode, HackerRank
+and GeeksforGeeks.
 
 **Focus Areas**
 
@@ -262,7 +345,7 @@ Data Structures • Algorithms • Problem Solving • Time Complexity • Space
 
 - Solved 320+ Data Structures & Algorithms problems.
 - 4-Star HackerRank.
-- Active problem-solving practice across coding platforms.
+- Problem-solving practice across multiple coding platforms.
 
 ---
 
@@ -297,7 +380,7 @@ Data Structures • Algorithms • Problem Solving • Time Complexity • Space
 
 - Advanced Microservices Architecture
 - Distributed Systems
-- System Design
+- High-Level and Low-Level System Design
 - Cloud-Native Applications
 - Scalable Backend Engineering
 - Event-Driven Architecture
@@ -317,6 +400,8 @@ Data Structures • Algorithms • Problem Solving • Time Complexity • Space
 <img src="https://img.shields.io/badge/Primary_Language-Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=00BFFF" />
 
 <img src="https://img.shields.io/badge/Backend-Spring_Boot-0D1117?style=for-the-badge&logo=springboot&logoColor=6DB33F" />
+
+<img src="https://img.shields.io/badge/Frontend-React.js-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" />
 
 </div>
 
@@ -348,6 +433,7 @@ Data Structures • Algorithms • Problem Solving • Time Complexity • Space
 
 - Scalable Backend Engineering
 - Distributed Systems and Microservices
+- Full Stack Application Development
 - Secure API Development
 - High-Performance Applications
 - System Design and Software Architecture
@@ -363,7 +449,7 @@ Data Structures • Algorithms • Problem Solving • Time Complexity • Space
 
 [![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/poonamkhushi)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/poonam-baghel-nitb2023)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/poonam-baghel-nitb2023)
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/poonambaghel/)
 
